@@ -14,6 +14,7 @@ export interface Profile {
   onboarding_complete: boolean;
   xp: number;
   rank: string;
+  bio: string;
   created_at: string;
   updated_at: string;
 }
@@ -27,6 +28,7 @@ export interface SocialUpdate {
   role: UserRole | null;
   xp: number;
   rank: string;
+  bio: string;
 }
 
 export interface BinderItem {
